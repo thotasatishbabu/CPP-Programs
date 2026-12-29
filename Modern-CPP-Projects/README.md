@@ -48,7 +48,7 @@ Each project stands alone. The numbers follow the [feature guide](../Modern-CPP-
 | 42 | Semaphores | [Connection pool](42-semaphores-connection-pool/README.md): enforce the maximum concurrent leases. |
 | 43 | Three-way comparison | [Release sorter](43-three-way-comparison-release-sorter/README.md): order numeric version components. |
 | 44 | C++23: `expected` | [Invoice parser](44-expected-invoice-parser/README.md): return line-specific validation errors. |
-| 45 | `print` | Command-line dashboard: format a daily activity summary. |
+| 45 | `print` | [Command-line dashboard](45-print-command-line-dashboard/README.md): format a daily activity summary. |
 | 46 | `flat_map` | Airport directory: benchmark lookup and insertion costs. |
 | 47 | `mdspan` | Heat map: address a flat buffer by row and column. |
 | 48 | `move_only_function` | Job queue: run callbacks that own exclusive resources. |
