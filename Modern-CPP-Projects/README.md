@@ -29,7 +29,7 @@ Each project stands alone. The numbers follow the [feature guide](../Modern-CPP-
 | 23 | `any` | [Plugin property bag](23-any-plugin-properties/README.md): diagnose wrong property types. |
 | 24 | `string_view` | [Log tokenizer](24-string-view-log-tokenizer/README.md): borrow fields only while the line is alive. |
 | 25 | `filesystem` | [Disk usage report](25-filesystem-disk-usage/README.md): surface inaccessible paths. |
-| 26 | Structured bindings | Sales summary: print region and revenue without copying entries. |
+| 26 | Structured bindings | [Sales summary](26-structured-bindings-sales-summary/README.md): print region and revenue without copying entries. |
 | 27 | `if constexpr` | Data exporter: quote strings but not numbers. |
 | 28 | Fold expressions | Checkout validator: combine independent rules. |
 | 29 | `shared_mutex` | Product cache: allow simultaneous readers during stable periods. |
