@@ -18,7 +18,7 @@ Each project stands alone. The numbers follow the [feature guide](../Modern-CPP-
 | 12 | `override`, `final` | [Notification gateway](12-override-final-notification-gateway/README.md): swap email and SMS test senders. |
 | 13 | Variadic templates | [Event logger](13-variadic-templates-event-logger/README.md): preserve mixed field types and order. |
 | 14 | `enum class` | [Order tracker](14-enum-class-order-tracker/README.md): reject dispatch of cancelled orders. |
-| 15 | `noexcept` | Resource handle: verify nonthrowing transfers and single cleanup. |
+| 15 | `noexcept` | [Resource handle](15-noexcept-resource-handle/README.md): verify nonthrowing transfers and single cleanup. |
 | 16 | C++14: generic lambdas | Sensor dashboard: filter integer and floating readings. |
 | 17 | `make_unique` | Printer driver factory: construct one owner per driver. |
 | 18 | Return type deduction | Unit converter: preserve fractional results. |
