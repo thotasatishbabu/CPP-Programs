@@ -1,0 +1,57 @@
+# Modern C++ mini-projects
+
+Each project stands alone. The numbers follow the [feature guide](../Modern-CPP-and-Win32.md). Project 01 is runnable; the remaining rows are project briefs. For each one, build a small input/output example, test a failure path and explain the design trade-off.
+
+| # | Topic | Project and acceptance check |
+|---|---|---|
+| 01 | C++11: `auto`, references and vectors | [Fleet service report](01-auto-references-vectors-fleet-service/README.md): include vehicles exactly at the service interval. |
+| 02 | `nullptr` | Parts lookup: distinguish a missing part from zero stock. |
+| 03 | Range-based loops | Warehouse stocktake: total quantities by aisle without changing the input. |
+| 04 | Lambdas | Price alerts: preserve each customer's threshold in a callback. |
+| 05 | Smart pointers and RAII | Session manager: release disconnected sessions even with observers. |
+| 06 | Move semantics | Image importer: transfer a frame without copying its pixels. |
+| 07 | Rvalue references | Upload inbox: distinguish borrowed data from consumed buffers. |
+| 08 | `thread` | Log scanner: join all file workers before printing results. |
+| 09 | `mutex` | Ticket desk: prevent two agents selling the last seat. |
+| 10 | `atomic` | Request counter: match the total from all workers. |
+| 11 | `constexpr` | Parcel rate card: verify weight boundaries with static assertions. |
+| 12 | `override`, `final` | Notification gateway: swap email and SMS test senders. |
+| 13 | Variadic templates | Event logger: preserve mixed field types and order. |
+| 14 | `enum class` | Order tracker: reject dispatch of cancelled orders. |
+| 15 | `noexcept` | Resource handle: verify nonthrowing transfers and single cleanup. |
+| 16 | C++14: generic lambdas | Sensor dashboard: filter integer and floating readings. |
+| 17 | `make_unique` | Printer driver factory: construct one owner per driver. |
+| 18 | Return type deduction | Unit converter: preserve fractional results. |
+| 19 | Variable templates | Geometry calculator: compare float and double precision. |
+| 20 | Init-capture | Deferred export: move a file writer into a queued task. |
+| 21 | C++17: `optional` | Settings reader: distinguish absent from explicit zero. |
+| 22 | `variant` | Device event router: handle every event type. |
+| 23 | `any` | Plugin property bag: diagnose wrong property types. |
+| 24 | `string_view` | Log tokenizer: borrow fields only while the line is alive. |
+| 25 | `filesystem` | Disk usage report: surface inaccessible paths. |
+| 26 | Structured bindings | Sales summary: print region and revenue without copying entries. |
+| 27 | `if constexpr` | Data exporter: quote strings but not numbers. |
+| 28 | Fold expressions | Checkout validator: combine independent rules. |
+| 29 | `shared_mutex` | Product cache: allow simultaneous readers during stable periods. |
+| 30 | Parallel algorithms | Batch image statistics: compare results and timings with sequential runs. |
+| 31 | `scoped_lock` | Stock transfers: preserve total stock across concurrent transfers. |
+| 32 | C++20: concepts | Measurement library: reject unsupported units at compile time. |
+| 33 | Ranges | Payroll preview: filter and transform without changing salaries. |
+| 34 | Coroutines | Paged record reader: suspend between pages and release on early exit. |
+| 35 | Modules | Pricing library: export the API but hide internal rules. |
+| 36 | `span` | Audio meter: process a subrange without copying samples. |
+| 37 | `jthread` | Background indexer: join workers before releasing state. |
+| 38 | `stop_token` | Backup simulator: cancel between chunks and report partial work. |
+| 39 | `format` | Receipt generator: align currency columns. |
+| 40 | `latch` | Service startup: wait for every dependency to initialize. |
+| 41 | `barrier` | Traffic simulation: synchronize every time step. |
+| 42 | Semaphores | Connection pool: enforce the maximum concurrent leases. |
+| 43 | Three-way comparison | Release sorter: order numeric version components. |
+| 44 | C++23: `expected` | Invoice parser: return line-specific validation errors. |
+| 45 | `print` | Command-line dashboard: format a daily activity summary. |
+| 46 | `flat_map` | Airport directory: benchmark lookup and insertion costs. |
+| 47 | `mdspan` | Heat map: address a flat buffer by row and column. |
+| 48 | `move_only_function` | Job queue: run callbacks that own exclusive resources. |
+| 49 | `stacktrace` | Diagnostic reporter: capture a trace at the failure site. |
+| 50 | `ranges::to` | Mailing list: materialize an independent filtered list. |
+| 51 | `scope_exit` | Report publisher: remove temporary output after a failed export. |
