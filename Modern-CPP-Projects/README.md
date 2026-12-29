@@ -10,7 +10,7 @@ Each project stands alone. The numbers follow the [feature guide](../Modern-CPP-
 | 04 | Lambda expressions | [Product price alerts](04-lambda-expressions-price-alerts/README.md): preserve each customer's threshold in a callback. |
 | 05 | Smart pointers and RAII | [Session manager](05-smart-pointers-raii-session-manager/README.md): release disconnected sessions even with observers. |
 | 06 | Move semantics | [Image importer](06-move-semantics-image-importer/README.md): transfer a frame without copying its pixels. |
-| 07 | Rvalue references | Upload inbox: distinguish borrowed data from consumed buffers. |
+| 07 | Rvalue references | [Upload inbox](07-rvalue-references-upload-inbox/README.md): distinguish borrowed data from consumed buffers. |
 | 08 | `thread` | Log scanner: join all file workers before printing results. |
 | 09 | `mutex` | Ticket desk: prevent two agents selling the last seat. |
 | 10 | `atomic` | Request counter: match the total from all workers. |
