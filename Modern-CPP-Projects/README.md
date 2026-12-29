@@ -50,7 +50,7 @@ Each project stands alone. The numbers follow the [feature guide](../Modern-CPP-
 | 44 | C++23: `expected` | [Invoice parser](44-expected-invoice-parser/README.md): return line-specific validation errors. |
 | 45 | `print` | [Command-line dashboard](45-print-command-line-dashboard/README.md): format a daily activity summary. |
 | 46 | `flat_map` | [Airport directory](46-flat-map-airport-directory/README.md): benchmark lookup and insertion costs. |
-| 47 | `mdspan` | Heat map: address a flat buffer by row and column. |
+| 47 | `mdspan` | [Heat map](47-mdspan-heat-map/README.md): address a flat buffer by row and column. |
 | 48 | `move_only_function` | Job queue: run callbacks that own exclusive resources. |
 | 49 | `stacktrace` | Diagnostic reporter: capture a trace at the failure site. |
 | 50 | `ranges::to` | Mailing list: materialize an independent filtered list. |
