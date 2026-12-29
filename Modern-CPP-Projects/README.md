@@ -26,7 +26,7 @@ Each project stands alone. The numbers follow the [feature guide](../Modern-CPP-
 | 20 | Init-capture | [Deferred export](20-init-capture-deferred-export/README.md): move a file writer into a queued task. |
 | 21 | C++17: `optional` | [Settings reader](21-optional-settings-reader/README.md): distinguish absent from explicit zero. |
 | 22 | `variant` | [Device event router](22-variant-device-events/README.md): handle every event type. |
-| 23 | `any` | Plugin property bag: diagnose wrong property types. |
+| 23 | `any` | [Plugin property bag](23-any-plugin-properties/README.md): diagnose wrong property types. |
 | 24 | `string_view` | Log tokenizer: borrow fields only while the line is alive. |
 | 25 | `filesystem` | Disk usage report: surface inaccessible paths. |
 | 26 | Structured bindings | Sales summary: print region and revenue without copying entries. |
