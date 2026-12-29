@@ -38,7 +38,7 @@ Each project stands alone. The numbers follow the [feature guide](../Modern-CPP-
 | 32 | C++20: concepts | [Measurement library](32-concepts-measurement-library/README.md): reject unsupported units at compile time. |
 | 33 | Ranges | [Payroll preview](33-ranges-payroll-preview/README.md): filter and transform without changing salaries. |
 | 34 | Coroutines | [Paged record reader](34-coroutines-paged-reader/README.md): suspend between pages and release on early exit. |
-| 35 | Modules | Pricing library: export the API but hide internal rules. |
+| 35 | Modules | [Pricing library](35-modules-pricing-library/README.md): export the API but hide internal rules. |
 | 36 | `span` | Audio meter: process a subrange without copying samples. |
 | 37 | `jthread` | Background indexer: join workers before releasing state. |
 | 38 | `stop_token` | Backup simulator: cancel between chunks and report partial work. |
