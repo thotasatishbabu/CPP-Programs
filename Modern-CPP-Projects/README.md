@@ -31,7 +31,7 @@ Each project stands alone. The numbers follow the [feature guide](../Modern-CPP-
 | 25 | `filesystem` | [Disk usage report](25-filesystem-disk-usage/README.md): surface inaccessible paths. |
 | 26 | Structured bindings | [Sales summary](26-structured-bindings-sales-summary/README.md): print region and revenue without copying entries. |
 | 27 | `if constexpr` | [Data exporter](27-if-constexpr-data-exporter/README.md): quote strings but not numbers. |
-| 28 | Fold expressions | Checkout validator: combine independent rules. |
+| 28 | Fold expressions | [Checkout validator](28-fold-expressions-checkout/README.md): combine independent rules. |
 | 29 | `shared_mutex` | Product cache: allow simultaneous readers during stable periods. |
 | 30 | Parallel algorithms | Batch image statistics: compare results and timings with sequential runs. |
 | 31 | `scoped_lock` | Stock transfers: preserve total stock across concurrent transfers. |
