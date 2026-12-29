@@ -1,11 +1,11 @@
 # Modern C++ mini-projects
 
-Each project stands alone. The numbers follow the [feature guide](../Modern-CPP-and-Win32.md). Project 01 is runnable; the remaining rows are project briefs. For each one, build a small input/output example, test a failure path and explain the design trade-off.
+Each project stands alone. The numbers follow the [feature guide](../Modern-CPP-and-Win32.md). Linked projects are runnable; the remaining rows are project briefs. Each project folder and README title include the topic and application.
 
 | # | Topic | Project and acceptance check |
 |---|---|---|
 | 01 | C++11: `auto`, references and vectors | [Fleet service report](01-auto-references-vectors-fleet-service/README.md): include vehicles exactly at the service interval. |
-| 02 | `nullptr` | Parts lookup: distinguish a missing part from zero stock. |
+| 02 | `nullptr` | [Spare parts lookup](02-nullptr-spare-parts/README.md): distinguish a missing part from zero stock. |
 | 03 | Range-based loops | Warehouse stocktake: total quantities by aisle without changing the input. |
 | 04 | Lambdas | Price alerts: preserve each customer's threshold in a callback. |
 | 05 | Smart pointers and RAII | Session manager: release disconnected sessions even with observers. |
