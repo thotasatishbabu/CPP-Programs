@@ -15,7 +15,7 @@ Each project stands alone. The numbers follow the [feature guide](../Modern-CPP-
 | 09 | `mutex` | [Ticket desk](09-mutex-ticket-desk/README.md): prevent two agents selling the last seat. |
 | 10 | `atomic` | [Request counter](10-atomic-request-counter/README.md): match the total from all workers. |
 | 11 | `constexpr` | [Parcel rate card](11-constexpr-parcel-rates/README.md): verify weight boundaries with static assertions. |
-| 12 | `override`, `final` | Notification gateway: swap email and SMS test senders. |
+| 12 | `override`, `final` | [Notification gateway](12-override-final-notification-gateway/README.md): swap email and SMS test senders. |
 | 13 | Variadic templates | Event logger: preserve mixed field types and order. |
 | 14 | `enum class` | Order tracker: reject dispatch of cancelled orders. |
 | 15 | `noexcept` | Resource handle: verify nonthrowing transfers and single cleanup. |
