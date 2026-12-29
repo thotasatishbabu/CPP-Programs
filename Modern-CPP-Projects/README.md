@@ -42,7 +42,7 @@ Each project stands alone. The numbers follow the [feature guide](../Modern-CPP-
 | 36 | `span` | [Audio meter](36-span-audio-meter/README.md): process a subrange without copying samples. |
 | 37 | `jthread` | [Background indexer](37-jthread-background-indexer/README.md): join workers before releasing state. |
 | 38 | `stop_token` | [Backup simulator](38-stop-token-backup/README.md): cancel between chunks and report partial work. |
-| 39 | `format` | Receipt generator: align currency columns. |
+| 39 | `format` | [Receipt generator](39-format-receipt-generator/README.md): align currency columns. |
 | 40 | `latch` | Service startup: wait for every dependency to initialize. |
 | 41 | `barrier` | Traffic simulation: synchronize every time step. |
 | 42 | Semaphores | Connection pool: enforce the maximum concurrent leases. |
