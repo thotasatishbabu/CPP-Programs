@@ -54,4 +54,4 @@ Each project stands alone. The numbers follow the [feature guide](../Modern-CPP-
 | 48 | `move_only_function` | [Job queue](48-move-only-function-job-queue/README.md): run callbacks that own exclusive resources. |
 | 49 | `stacktrace` | [Diagnostic reporter](49-stacktrace-diagnostic-reporter/README.md): capture a trace at the failure site. |
 | 50 | `ranges::to` | [Mailing list](50-ranges-to-mailing-list/README.md): materialize an independent filtered list. |
-| 51 | `scope_exit` | Report publisher: remove temporary output after a failed export. |
+| 51 | Scope exit (RAII guard) | [Report publisher](51-scope-exit-raii-report-publisher/README.md): remove temporary output after a failed export. |

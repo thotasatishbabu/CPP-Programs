@@ -130,7 +130,8 @@ Given your interest in Win32, we can also cover Windows desktop application deve
 | `std::move_only_function` | Move-only callbacks |
 | `std::stacktrace` | Diagnostics |
 | `std::ranges::to` | Converting ranges into containers |
-| `std::scope_exit` | Automatic cleanup |
+
+**Related technique (not C++23):** `std::experimental::scope_exit` belongs to the Library Fundamentals TS. [Project 51](Modern-CPP-Projects/51-scope-exit-raii-report-publisher/README.md) implements automatic cleanup with a local RAII guard.
 
 **Recommendation:** Master C++11 through C++20 first, then learn C++23 based on compiler and standard library support.
 
