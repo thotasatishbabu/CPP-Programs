@@ -23,7 +23,7 @@ Each project stands alone. The numbers follow the [feature guide](../Modern-CPP-
 | 17 | `make_unique` | [Printer driver factory](17-make-unique-printer-factory/README.md): construct one owner per driver. |
 | 18 | Return type deduction | [Unit converter](18-return-type-deduction-unit-converter/README.md): preserve fractional results. |
 | 19 | Variable templates | [Geometry calculator](19-variable-templates-geometry/README.md): compare float and double precision. |
-| 20 | Init-capture | Deferred export: move a file writer into a queued task. |
+| 20 | Init-capture | [Deferred export](20-init-capture-deferred-export/README.md): move a file writer into a queued task. |
 | 21 | C++17: `optional` | Settings reader: distinguish absent from explicit zero. |
 | 22 | `variant` | Device event router: handle every event type. |
 | 23 | `any` | Plugin property bag: diagnose wrong property types. |
