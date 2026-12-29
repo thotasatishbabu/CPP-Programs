@@ -7,7 +7,7 @@ Each project stands alone. The numbers follow the [feature guide](../Modern-CPP-
 | 01 | C++11: `auto`, references and vectors | [Fleet service report](01-auto-references-vectors-fleet-service/README.md): include vehicles exactly at the service interval. |
 | 02 | `nullptr` | [Spare parts lookup](02-nullptr-spare-parts/README.md): distinguish a missing part from zero stock. |
 | 03 | Range-based loops | [Warehouse stocktake](03-range-based-loops-warehouse-stocktake/README.md): total quantities by aisle without changing the input. |
-| 04 | Lambdas | Price alerts: preserve each customer's threshold in a callback. |
+| 04 | Lambda expressions | [Product price alerts](04-lambda-expressions-price-alerts/README.md): preserve each customer's threshold in a callback. |
 | 05 | Smart pointers and RAII | Session manager: release disconnected sessions even with observers. |
 | 06 | Move semantics | Image importer: transfer a frame without copying its pixels. |
 | 07 | Rvalue references | Upload inbox: distinguish borrowed data from consumed buffers. |
