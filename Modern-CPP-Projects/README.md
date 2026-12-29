@@ -13,7 +13,7 @@ Each project stands alone. The numbers follow the [feature guide](../Modern-CPP-
 | 07 | Rvalue references | [Upload inbox](07-rvalue-references-upload-inbox/README.md): distinguish borrowed data from consumed buffers. |
 | 08 | `thread` | [Log scanner](08-thread-log-scanner/README.md): join all file workers before printing results. |
 | 09 | `mutex` | [Ticket desk](09-mutex-ticket-desk/README.md): prevent two agents selling the last seat. |
-| 10 | `atomic` | Request counter: match the total from all workers. |
+| 10 | `atomic` | [Request counter](10-atomic-request-counter/README.md): match the total from all workers. |
 | 11 | `constexpr` | Parcel rate card: verify weight boundaries with static assertions. |
 | 12 | `override`, `final` | Notification gateway: swap email and SMS test senders. |
 | 13 | Variadic templates | Event logger: preserve mixed field types and order. |
