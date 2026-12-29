@@ -34,7 +34,7 @@ Each project stands alone. The numbers follow the [feature guide](../Modern-CPP-
 | 28 | Fold expressions | [Checkout validator](28-fold-expressions-checkout/README.md): combine independent rules. |
 | 29 | `shared_mutex` | [Product cache](29-shared-mutex-product-cache/README.md): allow simultaneous readers during stable periods. |
 | 30 | Parallel algorithms | [Batch image statistics](30-parallel-algorithms-image-statistics/README.md): compare results and timings with sequential runs. |
-| 31 | `scoped_lock` | Stock transfers: preserve total stock across concurrent transfers. |
+| 31 | `scoped_lock` | [Stock transfers](31-scoped-lock-stock-transfers/README.md): preserve total stock across concurrent transfers. |
 | 32 | C++20: concepts | Measurement library: reject unsupported units at compile time. |
 | 33 | Ranges | Payroll preview: filter and transform without changing salaries. |
 | 34 | Coroutines | Paged record reader: suspend between pages and release on early exit. |
