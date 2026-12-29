@@ -20,7 +20,7 @@ Each project stands alone. The numbers follow the [feature guide](../Modern-CPP-
 | 14 | `enum class` | [Order tracker](14-enum-class-order-tracker/README.md): reject dispatch of cancelled orders. |
 | 15 | `noexcept` | [Resource handle](15-noexcept-resource-handle/README.md): verify nonthrowing transfers and single cleanup. |
 | 16 | C++14: generic lambdas | [Sensor dashboard](16-generic-lambdas-sensor-dashboard/README.md): filter integer and floating readings. |
-| 17 | `make_unique` | Printer driver factory: construct one owner per driver. |
+| 17 | `make_unique` | [Printer driver factory](17-make-unique-printer-factory/README.md): construct one owner per driver. |
 | 18 | Return type deduction | Unit converter: preserve fractional results. |
 | 19 | Variable templates | Geometry calculator: compare float and double precision. |
 | 20 | Init-capture | Deferred export: move a file writer into a queued task. |
