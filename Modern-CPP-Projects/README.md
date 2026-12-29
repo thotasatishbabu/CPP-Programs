@@ -45,7 +45,7 @@ Each project stands alone. The numbers follow the [feature guide](../Modern-CPP-
 | 39 | `format` | [Receipt generator](39-format-receipt-generator/README.md): align currency columns. |
 | 40 | `latch` | [Service startup](40-latch-service-startup/README.md): wait for every dependency to initialize. |
 | 41 | `barrier` | [Traffic simulation](41-barrier-traffic-simulation/README.md): synchronize every time step. |
-| 42 | Semaphores | Connection pool: enforce the maximum concurrent leases. |
+| 42 | Semaphores | [Connection pool](42-semaphores-connection-pool/README.md): enforce the maximum concurrent leases. |
 | 43 | Three-way comparison | Release sorter: order numeric version components. |
 | 44 | C++23: `expected` | Invoice parser: return line-specific validation errors. |
 | 45 | `print` | Command-line dashboard: format a daily activity summary. |
