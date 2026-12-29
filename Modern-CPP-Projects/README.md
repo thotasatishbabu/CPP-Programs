@@ -41,7 +41,7 @@ Each project stands alone. The numbers follow the [feature guide](../Modern-CPP-
 | 35 | Modules | [Pricing library](35-modules-pricing-library/README.md): export the API but hide internal rules. |
 | 36 | `span` | [Audio meter](36-span-audio-meter/README.md): process a subrange without copying samples. |
 | 37 | `jthread` | [Background indexer](37-jthread-background-indexer/README.md): join workers before releasing state. |
-| 38 | `stop_token` | Backup simulator: cancel between chunks and report partial work. |
+| 38 | `stop_token` | [Backup simulator](38-stop-token-backup/README.md): cancel between chunks and report partial work. |
 | 39 | `format` | Receipt generator: align currency columns. |
 | 40 | `latch` | Service startup: wait for every dependency to initialize. |
 | 41 | `barrier` | Traffic simulation: synchronize every time step. |
